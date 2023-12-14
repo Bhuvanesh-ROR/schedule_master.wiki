@@ -1,0 +1,2 @@
+Welcome to the schedule_master wiki!
+This Schedule master Gem can be a valuable tool for managing background jobs and scheduling recurring tasks within Ruby applications. It allows developers to offload time-consuming or non-urgent tasks to a separate queue, improving the responsiveness and performance of the main application.
